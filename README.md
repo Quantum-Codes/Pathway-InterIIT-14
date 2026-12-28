@@ -6,7 +6,7 @@ The problem statement asked teams to build an end-to-end financial product on to
 
 ## My part
 
-This is [Ankit Sinha](https://quantum-codes.github.io/vigil360/)'s copy of the team repository. I did the pipeline architecture and integration: the Kafka, Debezium and PostgreSQL backbone, how the three risk-checking modules plug in, and combining them into one Pathway pipeline. Teammates built the modules, the risk model and the dashboard.
+Vigil360 was built by a team of eight. This is [Ankit Sinha](https://quantum-codes.github.io/vigil360/)'s copy of the team repository. I did the pipeline architecture and integration: the Kafka, Debezium and PostgreSQL backbone, how the three risk-checking modules plug in, and combining them into one Pathway pipeline. Teammates built the modules, the risk model and the dashboard.
 
 Team repository: [Pathway_Team_37_High_Prep_InterIIT14](https://github.com/AndrewGG-TheFirst/Pathway_Team_37_High_Prep_InterIIT14)
 
