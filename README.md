@@ -1,6 +1,6 @@
 # Vigil360 — KYC & Continuous Risk Screening
 
-> **5th place out of 23 teams at InterIIT TechMeet 14.0, IIT Patna** 
+> **5th place (tied) at InterIIT TechMeet 14.0, IIT Patna** 
 
 The problem statement asked teams to build an end-to-end financial product on top of [Pathway](https://pathway.com/) capable of handling high-velocity streaming data. We built **Vigil360** - a KYC screener with continuous risk evaluation that combines live sanctions/adverse-media data with transaction-pattern matching to flag suspicious entities in real time with enriched context of the person from the KYC and online information seamlessly integrated into a compliance dashboard.
 
