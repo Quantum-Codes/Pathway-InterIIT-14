@@ -1,8 +1,14 @@
 # Vigil360 — KYC & Continuous Risk Screening
 
-> **5th place (tied) at InterIIT TechMeet 14.0, IIT Patna** 
+> **Tied 5th on the Pathway problem statement at Inter IIT Tech Meet 14.0, IIT Patna**, for IIT Tirupati
 
 The problem statement asked teams to build an end-to-end financial product on top of [Pathway](https://pathway.com/) capable of handling high-velocity streaming data. We built **Vigil360** - a KYC screener with continuous risk evaluation that combines live sanctions/adverse-media data with transaction-pattern matching to flag suspicious entities in real time with enriched context of the person from the KYC and online information seamlessly integrated into a compliance dashboard.
+
+## My part
+
+This is [Ankit Sinha](https://quantum-codes.github.io/vigil360/)'s copy of the team repository. I did the pipeline architecture and integration: the Kafka, Debezium and PostgreSQL backbone, how the three risk-checking modules plug in, and combining them into one Pathway pipeline. Teammates built the modules, the risk model and the dashboard.
+
+Team repository: [Pathway_Team_37_High_Prep_InterIIT14](https://github.com/AndrewGG-TheFirst/Pathway_Team_37_High_Prep_InterIIT14)
 
 ## What it does
 
